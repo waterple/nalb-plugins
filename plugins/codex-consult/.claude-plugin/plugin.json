@@ -1,0 +1,9 @@
+{
+  "name": "codex-consult",
+  "version": "0.1.0",
+  "description": "Claude consults the local Codex (GPT) CLI to debate answer structure, logic, and counterarguments, then synthesizes the final answer. Facts come from authoritative sources, not model agreement.",
+  "author": {
+    "name": "water"
+  },
+  "keywords": ["codex", "gpt", "cross-validation", "second-opinion", "reasoning"]
+}

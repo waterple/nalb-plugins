@@ -1,0 +1,16 @@
+{
+  "name": "water-plugins",
+  "description": "water's personal Claude Code plugins",
+  "owner": {
+    "name": "water"
+  },
+  "plugins": [
+    {
+      "name": "codex-consult",
+      "description": "Consult the local Codex (GPT) CLI to critique an answer's logic, structure, and argumentation while Claude stays the main driver and writes the final synthesis. Facts stay grounded in authoritative sources, not model consensus.",
+      "source": "./plugins/codex-consult",
+      "category": "productivity",
+      "tags": ["codex", "gpt", "cross-validation", "second-opinion", "reasoning", "consult", "debate"]
+    }
+  ]
+}
