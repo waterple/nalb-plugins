@@ -1,4 +1,4 @@
-# water-plugins
+# nalb-plugins
 
 Personal Claude Code plugin marketplace. Holds one or more plugins; add more under `plugins/` and list them in `.claude-plugin/marketplace.json`.
 
@@ -13,22 +13,22 @@ Claude stays the main driver and final synthesizer, but consults the local **Cod
 ## Install (local, for development)
 
 ```
-/plugin marketplace add C:\Users\water\dev\water-plugins
-/plugin install codex-consult@water-plugins
+/plugin marketplace add <path-to-this-repo>
+/plugin install codex-consult@nalb-plugins
 /reload-plugins
 ```
 
 ## Install (after publishing to GitHub)
 
 ```
-/plugin marketplace add <your-github-repo-url>
-/plugin install codex-consult@water-plugins
+/plugin marketplace add waterple/nalb-plugins
+/plugin install codex-consult@nalb-plugins
 ```
 
 ## Layout
 
 ```
-water-plugins/
+nalb-plugins/
   .claude-plugin/marketplace.json     # marketplace manifest (lists plugins)
   plugins/
     codex-consult/
